@@ -4,11 +4,11 @@
 # Requirements
 - the model MUST be in OWL and specifically OWL-DL dialect
 - the model MUST be able to represent: 
-1. *syntactic structures*, 
-2. *constituency structures*, 
-3. *dependency structures*, 
-3. *rank structures* and 
-4. *derivational structures*.
+    1. *syntactic structures*, 
+    2. *constituency structures*, 
+    3. *dependency structures*, 
+    4. *rank structures* and 
+    5. *derivational structures*.
 - the model MUST use the typical language of each representation
 - the model MUST be stratified (at least, graphological, lexicogrammatical, and semantic structures)
 
