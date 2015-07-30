@@ -4,7 +4,7 @@
 - create software applications for the SFL research community that makes use of such annotations directly, and 
 - enable scholars with a transformational background to understand how their work relates to ours: differences and similarities.
 
-# Conventions 
+# Naming Conventions 
 This section describes the meaning of the terms that are used in current project. To stress a particular meaning meaning or definition of a word  the author shall use the prefix of the particular theory/context/vocabulary. For example if I want to stress that I refer to the meaning of a class as defined in OWL manual then will write "owl:Class" by adding "owl:xxx" prefix, if I want to emphasize the meaning of the unit in Sydney Grammar then I will write "SG:unit".
 
 When we use the following words: class, property, instance, data type, data value they primarily read according to the OWL definitions. 
