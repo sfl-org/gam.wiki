@@ -21,4 +21,8 @@ These are the concepts and relations that need to be accounted for in our annota
     - initiates/hasInitial
     - finalizes/hasFinal
   - follows/hasFollower (initiates/finalizes o hasConstituent not Self)
-    - succeeds/hasSubsequent 
+    - succeeds/hasSubsequent
+  - hasAssociate
+
+## Dependency Structure
+  - hasDependent/hasDominant
