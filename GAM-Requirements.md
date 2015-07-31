@@ -26,7 +26,7 @@ When we use the following words: class, property, instance, data type, data valu
 4. the model MUST be stratified (at least, graphological, lexicogrammatical, and semantic structures).
     - The model MUST allow for inter strata mappings/associations 
     - The implications of whether the model is stratified or it allows for inter strata associations shall be further explored 
-5. the model MUST account for the following concepts:
+5. the model MUST account for the following relations:
     - order relations (in the sense of relations between siblings) which can be an absolute or relative specification. The relative specification provides a (partial) ordering between units while the absolute specification anchors the element in a place. Relative order relation is transitive (a<b<c == a<c)
     - parent child relations (in the sense of part-whole). This relation is transitive (Parts of parts are parts of the whole) and antisymmetric (Nothing is a part of its parts)
     - dependency relations  
