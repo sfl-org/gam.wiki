@@ -2,12 +2,25 @@ These are the concepts and relations that need to be accounted for in our annota
 
 # OWL Classes (Concepts)
 
-1. Graphological form (segment)
-  - A graphological form or segment has a start/offset and an end index. Graphological forms may overlap in different ways.
-2. Lexicogrammatical Form
-  - A lexicogrammatical form is always associated with a graphological form. It has systemic features and other user-specified values. For any given text, lexicogrammatical forms are partially ordered and partially structured.
-3. Semantic Form
-  - A semantic form is always associated with a lexicogrammatical form. For any given text, semantic forms are partially structured, but not ordered.
+1. Graphic Form (image windows)
+  - A image canvas for the whole text
+  - A image subcanvas (glyph)
+    - that has upper left corner coordinates (X, Y)
+    - that has a size (Width, Height)
+2. Graphological Form (character sequences)
+  - A character sequence for the whole text
+  - A character subsequence (segment)
+    - that has an offset and a length (Offset, Length)
+  - Two characters may be associated with one single glyph: e.g. "f" + "i" in Word
+3. Lexicogrammatical Form (Unit)
+  - A unit can be a syntactic, dependency, or rank structure (see below)
+  - Each unit is always associated with a segment.
+  - In rank structures, there is no unit that is not associated with a segment (view from below: graphology)
+  - In rank structures, there is no unit that is not associated with a function (view from above: semantics)
+4. Semantic Form (Function)
+  - A semantic form is typically a composite structure.
+  - In GUM-3, it is a composite structure.
+  - In some approaches to semantics, it may also be represented as an atomic feature structure.
 
 # OWL Properties (Relations)
 
