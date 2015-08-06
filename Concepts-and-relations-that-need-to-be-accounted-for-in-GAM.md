@@ -12,12 +12,12 @@ These are the concepts and relations that need to be accounted for in our annota
   - A character subsequence (segment)
     - that has an offset and a length (Offset, Length)
   - Two characters may be associated with one single glyph: e.g. "f" + "i" in Word
-3. Lexicogrammatical Form (Unit)
+3. Lexicogrammatical Form (units)
   - A unit can be a syntactic, dependency, or rank structure (see below)
   - Each unit is always associated with a segment.
   - In rank structures, there is no unit that is not associated with a segment (view from below: graphology)
   - In rank structures, there is no unit that is not associated with a function (view from above: semantics)
-4. Semantic Form (Function)
+4. Semantic Form (functions)
   - A semantic form is typically a composite structure.
   - In GUM-3, it is a composite structure.
   - In some approaches to semantics, it may also be represented as an atomic feature structure.
