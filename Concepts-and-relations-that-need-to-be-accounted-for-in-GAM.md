@@ -3,8 +3,8 @@ These are the concepts and relations that need to be accounted for in our annota
 # OWL Classes (Concepts)
 
 1. Graphic Form (image canvas)
-  - A image canvas for the whole text
-  - A image subcanvas (glyph)
+  - An image canvas for the whole text
+  - An image subcanvas (glyph)
     - that has upper left corner coordinates (X, Y)
     - that has a size (Width, Height)
 2. Graphological Form (character sequences)
